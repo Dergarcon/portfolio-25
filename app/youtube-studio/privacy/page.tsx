@@ -31,18 +31,9 @@ export default function YouTubeStudioPrivacy() {
         <p className="mt-3 text-neutral-700 dark:text-neutral-300">
           This privacy policy describes how the video upload tools operated by
           Nick Marek (&quot;the Tools&quot;) handle data in connection with
-          YouTube API Services. The Tools manage two YouTube channels:
+          YouTube API Services. The Tools manage YouTube channels owned and
+          operated by Nick Marek.
         </p>
-        <ul className="mt-4 list-disc space-y-2 pl-6 text-neutral-700 dark:text-neutral-300">
-          <li>
-            <strong>Built From Nothing</strong> — English-language educational
-            documentaries
-          </li>
-          <li>
-            <strong>Licht der Erkenntnis</strong> — German-language educational
-            documentaries
-          </li>
-        </ul>
         <p className="mt-4 text-neutral-700 dark:text-neutral-300">
           The Tools are private command-line and web applications used solely by
           their owner. They are not distributed to or used by any third parties.
